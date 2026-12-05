@@ -1,0 +1,295 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Consulting Bird | Inicio</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header>
+    <h1>🐦 The Consulting Bird</h1>
+    <p>Especialistas en el cuidado de las aves</p>
+</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="servicios.html">Servicios</a>
+    <a href="contacto.html">Contacto</a>
+</nav>
+
+<main>
+    <section class="presentacion">
+        <h2>Bienvenidos a nuestra veterinaria</h2>
+        <p>Un lugar dedicado a proteger la salud y el bienestar de las aves.</p>
+    </section>
+
+    <section class="galeria">
+        <h2>Nuestras instalaciones</h2>
+        <div class="fotos">
+            <img src="imagenes/veterinaria1.jpg" alt="Instalaciones">
+            <img src="imagenes/veterinaria2.jpg" alt="Consultorio">
+            <img src="imagenes/veterinaria3.jpg" alt="Atención de aves">
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 The Consulting Bird | Cuidamos sus alas</p>
+</footer>
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios | The Consulting Bird</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header>
+    <h1>🐦 The Consulting Bird</h1>
+    <p>Nuestros servicios veterinarios</p>
+</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="servicios.html">Servicios</a>
+    <a href="contacto.html">Contacto</a>
+</nav>
+
+<main>
+    <section class="presentacion">
+        <h2>Servicios para tus aves</h2>
+        <p>Ofrecemos atención y orientación para el cuidado de diferentes especies de aves.</p>
+    </section>
+
+    <section class="servicios">
+        <article class="tarjeta">
+            <h3>Consulta veterinaria</h3>
+            <p>Evaluación del estado general de salud de las aves.</p>
+        </article>
+
+        <article class="tarjeta">
+            <h3>Asesoría nutricional</h3>
+            <p>Orientación sobre alimentación adecuada según la especie.</p>
+        </article>
+
+        <article class="tarjeta">
+            <h3>Cuidado del plumaje</h3>
+            <p>Orientación sobre higiene y mantenimiento del plumaje.</p>
+        </article>
+
+        <article class="tarjeta">
+            <h3>Medicina preventiva</h3>
+            <p>Controles y recomendaciones para prevenir enfermedades.</p>
+        </article>
+
+        <article class="tarjeta">
+            <h3>Asesoría de hábitat</h3>
+            <p>Recomendaciones para ofrecer espacios seguros y adecuados.</p>
+        </article>
+
+        <article class="tarjeta">
+            <h3>Atención a domicilio</h3>
+            <p>Atención veterinaria en casa, según disponibilidad y cobertura.</p>
+        </article>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 The Consulting Bird</p>
+</footer>
+
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | The Consulting Bird</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header>
+    <h1>🐦 The Consulting Bird</h1>
+    <p>Estamos para ayudarte</p>
+</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+    <a href="servicios.html">Servicios</a>
+    <a href="contacto.html">Contacto</a>
+</nav>
+
+<main>
+    <section class="presentacion">
+        <h2>Contáctanos</h2>
+        <p>Estamos disponibles para orientarte sobre la salud y el cuidado de tus aves.</p>
+    </section>
+
+    <section class="contacto">
+        <h2>Información de contacto</h2>
+
+        <p><strong>Teléfono:</strong> [Tu número]</p>
+        <p><strong>WhatsApp:</strong> [Tu número]</p>
+        <p><strong>Dirección:</strong> [Dirección de la veterinaria]</p>
+        <p><strong>Horario:</strong> [Horario de atención]</p>
+
+        <h2>Servicio a domicilio</h2>
+        <p>Consulta por nuestra disponibilidad de atención veterinaria a domicilio.</p>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 The Consulting Bird | Cuidamos sus alas</p>
+</footer>
+
+</body>
+</html>
+
+
+/* COLORES PRINCIPALES */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #F5F0E6;
+    color: #526B55;
+}
+
+/* ENCABEZADO */
+
+header {
+    background-color: #A8BFA0;
+    text-align: center;
+    padding: 30px;
+    color: #FFFFFF;
+}
+
+header h1 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+/* MENU */
+
+nav {
+    background-color: #526B55;
+    padding: 18px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #D6B98C;
+}
+
+/* PRESENTACION */
+
+.presentacion {
+    text-align: center;
+    padding: 35px 20px;
+}
+
+h2 {
+    color: #795B46;
+}
+
+/* GALERIA */
+
+.galeria {
+    text-align: center;
+    padding: 20px;
+}
+
+.fotos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.fotos img {
+    width: 280px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* SERVICIOS */
+
+.servicios {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 30px;
+}
+
+.tarjeta {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 3px 8px #00000015;
+}
+
+.tarjeta h3 {
+    color: #795B46;
+}
+
+/* CONTACTO */
+
+.contacto {
+    background-color: white;
+    margin: 30px auto;
+    padding: 30px;
+    max-width: 650px;
+    border-radius: 12px;
+    line-height: 1.8;
+}
+
+/* PIE DE PAGINA */
+
+footer {
+    background-color: #526B55;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+}
+
+/* CELULARES */
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 26px;
+    }
+
+    nav a {
+        margin: 7px;
+        font-size: 14px;
+    }
+
+    .fotos img {
+        width: 100%;
+    }
+}
+
